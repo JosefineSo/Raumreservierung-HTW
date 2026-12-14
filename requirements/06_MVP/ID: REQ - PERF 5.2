@@ -1,0 +1,7 @@
+ID: REQ - PERF 5.2 (Wiederherstellbarkeit)
+
+Relevanz: Bereits gespeicherte Buchungen dürfen nicht verloren gehen. Sie müssen im System gespeichert werden.
+
+Anforderungen: Nach einem Systemausfall müssen bestehende Reservierungen wiederhergestellt werden können, damit keine Buchungsinformationen verloren gehen. Reservierungen werden regelmäßig (1x am Tag) aus der Cloud heruntergeladen, lokal gespeichert und nach Absturz tagesaktuell wieder hochgeladen?
+
+Abnahmekriterium: System wird bewusst abgestürzt und es wird geprüft ob sich die Buchungen/Reservierungen Wiederstellen lassen. Maximal zulässiger Datenverlust: 24 Stunden. Wiederherstellung innerhalb von 2 Stunden. 
