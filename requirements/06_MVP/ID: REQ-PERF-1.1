@@ -1,0 +1,17 @@
+ID: REQ-PERF-1.1
+Funktionale Vollständigkeit - Funktionale Eignung
+Anforderung: Funktionale Vollständigkeit
+Vollständigkeit der Software ist gegeben, wenn Anwender Räumer der HTW Berlin buchen können und Buchungen stornieren können. Auch muss eine Buchung anderen Anwendern angezeigt werden und die Verfügbarkeit in Zeiträumen von bereits erfolgten Buchungen muss geändert werden.
+Wenn ein Anwender einen Raum in einem Zeitraum buchen will, in der der Raum bereit belegt ist, soll die Buchung abgelehnt werden.
+
+
+Relevanz:
+- Software soll entwickelt werden um Räume zu reservieren, dies ist die Hauptaufgabe.
+- Doppelbuchung führt dazu das Anwender wieder keinen Raum zur Verfügung haben und somit die Software ihr Ziel nicht erfüllt hat.
+- Um Doppeltbuchung zu vermeiden, müssen gebuchte Zeiträume für weitere Buchungen geblockt werden und geblockte Zeiträume für Anwender sichtbar werden.
+
+Identifizierbarkeit:
+- Nach Buchungsprozess wird eine Reservierungsbestätigung angezeigt und gebuchter Zeitraum ist für raum nicht mehr auswählbar
+
+Überprüfbarkeit:
+- Test-Lauf einer Raumbuchung und anschließendes Überprüfen im System, ob Reservierung angezeigt wird und Raumverfügbarkeit geändert wurde.
