@@ -4,6 +4,8 @@ aus der ISO-Kategorie 9. Betriebssicherheit (Safety)
 
 **ID:** REQ-SAFE-9.1
 
-**Anforderung:** Festgelegte Reservierungsregeln, beispielsweise maximale Reservierungsdauer oder zeitliche Einschränkungen, systemseitig durchgesetzt werden. Diese Einschränkungen dürfen auch durch fehlerhafte Benutzereingaben nicht umgangen werden können.
+**Anforderung:** Die Website muss sicherstellen, dass sensible Systemressourcen und technische Schnittstellen nur innerhalb festgelegter Grenzen genutzt werden können. Dazu gehören beispielsweise Begrenzungen der Anzahl gleichzeitiger Anfragen, der Größe hochgeladener Dateien sowie der maximal zulässigen Datenmengen bei Schnittstellenabfragen.
 
-**Abnahmekriterium:** Das System verhindert zuverlässig Reservierungen, bei denen die maximale Raumkapazität oder festgelegte Reservierungsbeschränkungen überschritten werden. Auch bei ungültigen oder manipulierten Eingaben werden die definierten Grenzen eingehalten.
+Werden diese Grenzen überschritten, muss das System die entsprechenden Anfragen kontrolliert ablehnen, ohne dass die Stabilität oder Verfügbarkeit der gesamten Anwendung beeinträchtigt wird.
+
+**Abnahmekriterium:** Bei Überschreitung der festgelegten Grenzwerte werden entsprechende Anfragen abgelehnt. Die Website bleibt weiterhin funktionsfähig und reagiert auf reguläre Anfragen.
