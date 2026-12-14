@@ -4,8 +4,8 @@ aus der ISO-Kategorie 9. Betriebssicherheit (Safety)
 
 **ID:** REQ-SAFE-9.2
 
-**Anforderung:** Das System muss fehlerhafte oder widersprüchliche Reservierungszustände erkennen können. Dazu gehören beispielsweise doppelte Raumreservierungen für denselben Zeitraum, nicht verfügbare Räume, die dennoch als buchbar angezeigt werden, oder inkonsistente Reservierungsdaten.
+**Anforderung:** Das System muss ungewöhnliche technische Betriebszustände erkennen, die auf mögliche Sicherheitsprobleme oder technische Fehlentwicklungen hinweisen. Dazu gehören beispielsweise eine ungewöhnlich hohe Anzahl fehlgeschlagener Anmeldeversuche, stark ansteigende Antwortzeiten oder eine kontinuierlich zunehmende Auslastung des Servers.
 
-Erkannte Unstimmigkeiten müssen protokolliert und für die zuständigen Administratoren nachvollziehbar dargestellt werden, damit diese frühzeitig eingreifen und mögliche Probleme beheben können.
+Solche Auffälligkeiten müssen automatisch erkannt und protokolliert werden, damit potenzielle Probleme frühzeitig identifiziert und durch die zuständigen Administratoren untersucht werden können.
 
-**Abnahmekriterium:** Das System erkennt und protokolliert fehlerhafte oder widersprüchliche Reservierungszustände. Administratoren können die erkannten Probleme einsehen und nachvollziehen. Doppelte Reservierungen desselben Raumes für denselben Zeitraum werden verhindert.
+**Abnahmekriterium:** Bei simulierten ungewöhnlichen Betriebszuständen erkennt das System die definierten Auffälligkeiten und erstellt entsprechende Protokolleinträge. Die Administratoren können die erkannten Auffälligkeiten einsehen und deren zeitlichen Verlauf nachvollziehen.
