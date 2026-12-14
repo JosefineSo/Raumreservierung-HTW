@@ -1,0 +1,22 @@
+ID: REQ-PERF-1.2
+Funktionale Korrektheit - Funktionale Eignung
+Anforderung: Funktionale Korrektheit
+Die Software muss so Präzise sein das Anwender mit getätigten Buchungen inklusive Zeitabschnitt (Stundenabschnitt) und Rauminformation korrekt festgehalten werden.
+Anwender mit Matrikelnummer identifizieren. Nummern oder Anwender dürfen bei Gleichheit oder Ähnlichkeit nicht vertauscht werden.
+Rauminformationen mit Campus, Gebäude und Raumnummer müssen korrekt festgehalten werden.
+Zeiten müssen bis auf die Minute genau festgehalten werden.
+
+Relevanz:
+Studenten haben eventuell gleichen Namen aber müssen unterschieden werden.--> Matrikelnummer
+Raumnummern doppeln sich zwischen Gebäuden oder von einem zum nächsten Campus, daher volle Raumbeschreibung mit Campus und Gebäude.
+Räume sollen in Abschnitten Minuten genau gebucht werden können.
+
+Identifizierbarkeit:
+- gesamte Raumbezeichnungen
+- Zeitangabe erlaubt Minuten Anpassung
+- Software nutzt Matrikelnummer für Anwenderunterscheidung
+
+
+Überprüfbarkeit:
+- in Buchungsprozess überprüfen
+- Testanwender mit gleichem Namen versuchen Buchungen zu tätigen und schauen ob Buchungen einzeln angezeigt werden oder als von einem Anwender getätigt
